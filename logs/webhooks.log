@@ -1,0 +1,8 @@
+[2026-03-20T01:31:21.343Z] [INFO] [http] GET /health → 200 (3ms) from ::ffff:172.17.0.1
+[2026-03-20T01:31:50.568Z] [INFO] [http] GET /health → 200 (1ms) from ::ffff:172.17.0.1
+[2026-03-20T01:31:50.585Z] [INFO] [woocommerce] Order received: #9999
+[2026-03-20T01:31:50.586Z] [INFO] [woocommerce] Order #9999 is EXPRESS → sending Telegram notification
+[2026-03-20T01:31:50.998Z] [INFO] [telegram] Message sent to chat -5135627121
+[2026-03-20T01:31:50.999Z] [INFO] [express-orders] Express order #9999 | Customer: Test | Total: 19000
+[2026-03-20T01:31:51.000Z] [INFO] [http] POST /webhooks/woocommerce/orders → 200 (415ms) from ::ffff:172.17.0.1
+[2026-03-20T01:37:22.094Z] [INFO] [http] GET /health → 200 (5ms) from ::ffff:172.17.0.1
